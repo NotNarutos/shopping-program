@@ -67,7 +67,7 @@ def login():
             if found == False:
                 print("\nInvalid username or pw. Please try again.")
 
-print("\nWELCOME TO THE USER PORTAL!")
+print("\nWELCOME TO THE USER PORTAL OF CARTIFY!!!!")
 print("\n================================")
 print("\n1. Register")
 print("\n2. Login")

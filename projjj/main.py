@@ -1,5 +1,5 @@
 admin_pw = "admin123"
-print("\nWELCOME TO _______ STORE")
+print("\nWELCOME TO CARTIFY STORE!!!")
 print("\nPLEASE SELECT AN OPTION:")
 print("\n1. CUSTOMER PORTAL")
 print("\n2. ADMIN PORTAL")

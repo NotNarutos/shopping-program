@@ -1,4 +1,4 @@
-Product Name,Category,price,stock
-1,asus,electronics,120000.0,34
-3,samsung,electronics,120000.0,500
-4,iphone,electronics,45,300
+Product ID,Product Name,Category,Price,stock
+2,acer,laptop,23000.0,23
+1,acer,laptop,2300000.0,23
+6,pre,ew,34.0,9
