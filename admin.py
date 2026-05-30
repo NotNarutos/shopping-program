@@ -1,28 +1,9 @@
 import csv
 
 import os
-def view():
-    with open("products.csv", "r", newline="") as f:
-            reader = csv.reader(f)
-            headers = next(reader)
-            if headers:
-                print("\t\t\t".join(headers))
-                print("-" * 80)
-                for row in reader:
-                    print("\t\t\t\t".join(row))
-            else:
-                print("\nNo products found.")
-with open("products.csv", "a+", newline="") as f:
-    reader = csv.reader(f)  
-    f.seek(0, os.SEEK_END)
-    if f.tell() == 0:
-        csv.writer(f).writerow(["Product ID","Product Name", "Category", "Price", "stock"])
-
-with open("customers.csv", "w", newline="") as f:
-    csv.writer(f).writerow(["Customer ID", "Name", "Phone Number"])
 x="yes"
 while x=="yes":
-    print("\nWELCOME TO _______ STORE")
+    print("\nWELCOME TO CARTIFY STORE!!!")
     print("\n================================")
     print("\n1. View Products")
     print("\n2. Add Product")
@@ -36,7 +17,7 @@ while x=="yes":
 
 #choice 1
     if choice == "1":
-        view()
+        import view
 #choice 2
     elif choice == "2":
         if os.path.getsize("products.csv") == 0:
@@ -44,7 +25,7 @@ while x=="yes":
                 csv.writer(f).writerow(["Product ID","Product Name", "Category", "Price", "stock"])
         else:
            import products
-           view()
+           import view
        
 #choice 3
     elif choice == "3":

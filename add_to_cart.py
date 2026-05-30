@@ -1,5 +1,5 @@
 import csv
-print("CART CONTENTS:")
+print("CARTIFY CONTENTS:")
 p_id = input("Enter the product ID: ").strip()
 qty = int(input("Enter the quantity: ").strip())
 if qty<=0:

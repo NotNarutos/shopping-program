@@ -1,5 +1,5 @@
 import csv
-print("CART CONTENTS:")
+print("CARTIFY CONTENTS:")
 print("PRODUCT NAME | PRICE | QUANTITIY")
 print("---------------------------------")
 with open("cart.csv", "r", newline="") as f:
