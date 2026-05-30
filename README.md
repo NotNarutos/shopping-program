@@ -2,7 +2,8 @@
 <br>
 python project
 <br>
-->Features
+Features
+<br>
 login/register
 admin(add,search,delete a product/ ban a member)
 <br>
