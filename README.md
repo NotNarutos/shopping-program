@@ -1,1 +1,42 @@
-# Shop Management System\n\nA beginner-level Python shop management project. It uses CSV files to keep its product and customer records.\n\n## Features\n\n### Customer portal\n- Register and log in\n- Browse available products\n- Add products to a cart and check out\n- Manage a wishlist\n\n### Admin portal\n- View and add products\n- Search for products\n- Update stock and delete products\n- Ban a customer account\n\n## Requirements\n\n- Python 3.9 or newer\n- No third-party packages are required\n\n## Run locally\n\n1. Open a terminal in this repository.\n2. Enter the project folder:\n\n   ```bash\n   cd projjj\n   ```\n\n3. Start the program:\n\n   ```bash\n   python3 main.py\n   ```\n\nOn Windows, use `py main.py` or `python main.py` if needed.\n\n## Project structure\n\nThe `projjj` folder contains the Python modules and CSV files used by the program. The CSV files are the local data storage for this learning project.\n\n## Important note\n\nThis is a school-level practice project, not a production store. It stores account information in local CSV files and does not provide production-grade password security. Use dummy data only; do not enter real passwords or personal customer information.\n
+# Shop Management System
+
+This is a Python project I made for practising a small shop system. It has a customer side and an admin side, and it stores its information in CSV files.
+
+## What it can do
+
+### Customer side
+- Create an account and log in
+- View the products in the shop
+- Add items to the cart and check out
+- Add or remove items from a wishlist
+
+### Admin side
+- View and add products
+- Search for products
+- Change stock or remove products
+- Ban a customer account
+
+## Run it
+
+You need Python 3.9 or newer. No extra packages are needed.
+
+1. Open a terminal.
+2. Go into the project folder:
+
+```bash
+cd projjj
+```
+
+3. Start the program:
+
+```bash
+python3 main.py
+```
+
+## Files
+
+The Python files contain the program, while the CSV files are used to store products, cart details, customer details and wishlist items.
+
+## Please note
+
+This is a school-level practice project, not a real online store. It does not have proper production-level account security. Use dummy details only, not real passwords or personal customer information.
