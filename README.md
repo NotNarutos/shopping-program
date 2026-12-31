@@ -1,13 +1,1 @@
-# shopping-program
-<br>
-python project
-<br>
-Features
-<br>
-login/register
-<br>
-user(view prods,add to cart,view cart,checkout)
-<br>
-admin(add,search,delete a product/ ban a member)
-<br>
-how to run-> main.py
+# Shop Management System\n\nA beginner-level Python shop management project. It uses CSV files to keep its product and customer records.\n\n## Features\n\n### Customer portal\n- Register and log in\n- Browse available products\n- Add products to a cart and check out\n- Manage a wishlist\n\n### Admin portal\n- View and add products\n- Search for products\n- Update stock and delete products\n- Ban a customer account\n\n## Requirements\n\n- Python 3.9 or newer\n- No third-party packages are required\n\n## Run locally\n\n1. Open a terminal in this repository.\n2. Enter the project folder:\n\n   ```bash\n   cd projjj\n   ```\n\n3. Start the program:\n\n   ```bash\n   python3 main.py\n   ```\n\nOn Windows, use `py main.py` or `python main.py` if needed.\n\n## Project structure\n\nThe `projjj` folder contains the Python modules and CSV files used by the program. The CSV files are the local data storage for this learning project.\n\n## Important note\n\nThis is a school-level practice project, not a production store. It stores account information in local CSV files and does not provide production-grade password security. Use dummy data only; do not enter real passwords or personal customer information.\n
